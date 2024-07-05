@@ -1,6 +1,6 @@
 ## 😊 방끗
 - 서비스 소개
 - 킥오프 미팅
-- 우리 사용 설명서
+- [우리 사용 설명서](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6-%EB%B0%A9%EB%81%97-%EC%9E%85%EC%A3%BC%EB%AF%BC-%EC%86%8C%EA%B0%9C)
 - 팀문화
 - 깃 컨벤션
