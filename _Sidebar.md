@@ -4,3 +4,6 @@
 - [👨‍👩‍👧‍👦 방끗 입주민 소개](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6-%EB%B0%A9%EB%81%97-%EC%9E%85%EC%A3%BC%EB%AF%BC-%EC%86%8C%EA%B0%9C)
 - 팀문화
 - 깃 컨벤션
+
+## 🔑 프론트엔드
+## 🔒 백엔드
