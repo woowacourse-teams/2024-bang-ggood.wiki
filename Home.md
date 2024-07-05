@@ -1,1 +1,1 @@
-Welcome to the 2024-bang-ggood wiki!
+<img width="500" alt="스크린샷 2024-07-05 오후 5 21 16" src="https://github.com/woowacourse-teams/2024-bang-ggood/assets/98975580/8d5d0f21-3e4c-42f8-b5fb-272ca46f6c7a">
