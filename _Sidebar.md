@@ -6,7 +6,7 @@
 - [🚥 깃 컨벤션](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%F0%9F%9A%A5-%EA%B9%83-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [👤 사용자 시나리오](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%F0%9F%91%A4-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 ## 🔑 프론트엔드
-- [🧩 FE Webpack 기반의 React & TypeScript 환경 세팅](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/FE-Webpack-%EA%B8%B0%EB%B0%98%EC%9D%98-React-&-TypeScript-%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85)
+- [🧩 FE Webpack 기반 환경 세팅](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/FE-Webpack-%EA%B8%B0%EB%B0%98%EC%9D%98-React-&-TypeScript-%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85)
 - [🛠️ FE 코드 컨벤션](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%F0%9F%9B%A0%EF%B8%8F%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [🤔 스타일 선택 이유 (Emotion)](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%F0%9F%A4%94-%EC%8A%A4%ED%83%80%EC%9D%BC-%EC%84%A0%ED%83%9D%EC%9D%B4%EC%9C%A0-(Emotion))
 ## 🔒 백엔드
