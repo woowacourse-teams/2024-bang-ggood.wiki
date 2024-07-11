@@ -12,7 +12,7 @@
 - maven의 경우 pom.xml을 활용하는데 build라는 동적인 요소를 xml로 정의하기에는 어려운 부분이 많다.
 - gradle은 DSL을 제공하는데 xml보다 가독성이 훨씬 뛰어나고 빌드 속도가 빠르다.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/9a4bc815-34f1-475c-b645-ef67d37c2f4a/27611a3a-d8cd-44c4-af1c-e66d807773a1/Untitled.png)
+![image](https://github.com/woowacourse-teams/2024-bang-ggood/assets/94783621/8be88df7-62d4-4321-b7e9-00b93c675365)
 
 ## Spring Boot : 3.3.1
 
