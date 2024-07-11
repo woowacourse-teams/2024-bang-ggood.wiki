@@ -4,7 +4,7 @@
 - [👨‍👩‍👧‍👦 방끗 입주민 소개](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6-%EB%B0%A9%EB%81%97-%EC%9E%85%EC%A3%BC%EB%AF%BC-%EC%86%8C%EA%B0%9C)
 - [🗒️ 608동 규칙](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%F0%9F%97%92%EF%B8%8F-608%EB%8F%99-%EA%B7%9C%EC%B9%99)
 - [🚥 깃 컨벤션](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%F0%9F%9A%A5-%EA%B9%83-%EC%BB%A8%EB%B2%A4%EC%85%98)
-
+- [👤 사용자 시나리오](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%F0%9F%91%A4-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 ## 🔑 프론트엔드
 - [🛠️ 코드 컨벤션](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%F0%9F%9B%A0%EF%B8%8F%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [🤔 스타일 선택 이유(Emotion)](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%F0%9F%A4%94-%EC%8A%A4%ED%83%80%EC%9D%BC-%EC%84%A0%ED%83%9D%EC%9D%B4%EC%9C%A0-(Emotion))
