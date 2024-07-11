@@ -8,5 +8,5 @@
 ## 🔑 프론트엔드
 ## 🔒 백엔드
 - [🖥️ BE 기술 스택](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%F0%9F%96%A5%EF%B8%8F-BE-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
-- [✅ BE 기술 컨벤션](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%E2%9C%85-BE-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [✅ BE 코드 컨벤션](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%E2%9C%85-BE-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 ## 📢 데모데이
