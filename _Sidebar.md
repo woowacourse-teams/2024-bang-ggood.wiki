@@ -7,6 +7,7 @@
 
 ## 🔑 프론트엔드
 - [🛠️ 코드 컨벤션](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%F0%9F%9B%A0%EF%B8%8F%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [🤔 스타일 선택 이유(Emotion)](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%F0%9F%A4%94-%EC%8A%A4%ED%83%80%EC%9D%BC-%EC%84%A0%ED%83%9D%EC%9D%B4%EC%9C%A0-(Emotion))
 ## 🔒 백엔드
 - [🖥️ BE 기술 스택](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%F0%9F%96%A5%EF%B8%8F-BE-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [✅ BE 코드 컨벤션](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%E2%9C%85-BE-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
