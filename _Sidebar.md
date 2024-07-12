@@ -11,6 +11,6 @@
 - [🤔 스타일 선택 이유 (Emotion)](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%F0%9F%A4%94-%EC%8A%A4%ED%83%80%EC%9D%BC-%EC%84%A0%ED%83%9D%EC%9D%B4%EC%9C%A0-(Emotion))
 - [🌈서비스 타겟 환경 및 브라우저 지원 범위 선정](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%F0%9F%8C%88%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%83%80%EA%B2%9F-%ED%99%98%EA%B2%BD-%EB%B0%8F-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80-%EC%A7%80%EC%9B%90-%EB%B2%94%EC%9C%84-%EC%84%A0%EC%A0%95)
 ## 🔒 백엔드
-- [🛠️ BE 코드 컨벤션](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%F0%9F%9B%A0%EF%B8%8F-BE-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [🖥️ BE 기술 스택](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%F0%9F%96%A5%EF%B8%8F-BE-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
+- [🛠️ BE 코드 컨벤션](https://github.com/woowacourse-teams/2024-bang-ggood/wiki/%F0%9F%9B%A0%EF%B8%8F-BE-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 ## 📢 데모데이
