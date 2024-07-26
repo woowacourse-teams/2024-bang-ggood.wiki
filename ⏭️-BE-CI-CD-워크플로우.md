@@ -11,7 +11,7 @@
 - CI 과정을 통해 실수로 테스트를 돌리지 않고 코드를 머지하는 휴먼 에러를 막을 수 있다. 
 
 ## CD(Continuous Deployment)
-![image](https://github.com/user-attachments/assets/0f52a8a7-78f8-4e28-af6f-b56038b9d28e)
+![image](https://github.com/user-attachments/assets/a9eb864d-7426-4fa6-abdd-82bd1e7f8303)
 
 ### Build
 - 생성되있던 PR이 merge될 경우 스크립트를 기반으로 CD 과정을 진행한다.
