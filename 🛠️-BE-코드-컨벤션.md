@@ -44,8 +44,7 @@ import static all other imports
 - equals & toString & hashcode
     - domain 및 entity에서 모두 재정의한다.
     - equals 시 id만 비교한다.
-- id의 경우, Long이 아닌 long 타입을 사용한다.
-
+- id는 Long 타입을 사용한다.
 
 ## 8. Repository
 
