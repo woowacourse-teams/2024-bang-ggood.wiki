@@ -6,7 +6,6 @@
 <p>
 자취 초보러들이 방 구하기를 쉽게 만들어주기 위해, 프로 자취생 5명을 중심으로 결성한 팀, 방끗입니다:) <br/>
 여러분들이 저희 서비스와 함께 좋은 방을 구한 후 나중에 방끗😆 웃을 수 있게 되는 좋은 서비스를 만들도록 노력하겠습니다!</p>
-![image](https://github.com/user-attachments/assets/71d07c90-22ca-4ceb-b150-c5bd75926745)
 
 | Back end | Back end | Back end | Back end | Front end | Front end | Front end |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
