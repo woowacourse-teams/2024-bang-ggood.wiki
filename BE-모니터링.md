@@ -1,3 +1,7 @@
+
+<img width="1198" alt="image" src="https://github.com/user-attachments/assets/68fe25f1-6250-4a09-9ff0-e658181f1cbf">
+
+
 ## 모니터링 도구를 도입한 배경
 
 현재 서버 로그를 확인하기 위해서는 ssh 접속을 통해 ec2 내부의 로그 파일에 접근해야 한다.
