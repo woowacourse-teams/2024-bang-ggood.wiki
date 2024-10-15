@@ -34,6 +34,10 @@
     - 디스트 사용량
     - 로그
 3. CloudWatch agent 설치 과정
+```
+wget https://amazoncloudwatch-agent.s3.amazonaws.com/ubuntu/arm64/latest/amazon-cloudwatch-agent.deb
+sudo dpkg -i -E ./amazon-cloudwatch-agent.deb
+```
     
     ```java
     ================================================================
