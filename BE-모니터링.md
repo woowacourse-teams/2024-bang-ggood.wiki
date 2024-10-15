@@ -253,7 +253,7 @@ sudo dpkg -i -E ./amazon-cloudwatch-agent.deb
     //우선 default로 설정해주었다
     //추후에 server.log 파일을 모니터링 하도록 수정하였다
     Log file path:
-    /home/ubuntu/actions-runner/log/cloudwatch.log
+    /home/ubuntu/actions-runner/server.log
     Log group name:
     default choice: [cloudwatch.log]
     2024-bang-ggood-prod1
@@ -400,7 +400,7 @@ sudo dpkg -i -E ./amazon-cloudwatch-agent.deb
 			}
 		}
 	}
-}
+
     Please check the above content of the config.
     The config file is also located at /opt/aws/amazon-cloudwatch-agent/bin/config.json.
     Edit it manually if needed.
