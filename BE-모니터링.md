@@ -252,6 +252,7 @@
     /home/ubuntu/actions-runner/log/cloudwatch.log
     Log group name:
     default choice: [cloudwatch.log]
+    2024-bang-ggood-prod1
     
     // 로그 그룹에서 기본 저장 옵션과 덜 자주 조회되는 로그 데이터를 저장하기 위한 옵션을 선택한다 
     // 기간을 밑에서 비교적 짧게 설정할 예정이기 때문에
@@ -264,7 +265,7 @@
     // 로그 이벤트의 연속적인 스트림 이것을 그룹으로 묶은 것이 로그 그룹이다
     Log stream name:
     default choice: [{instance_id}]
-    bang-ggood
+    server-log
     
     //로그를 몇일동안 저장하고 삭제할건지에 대해 90일로 설정했다
     // -1의 경우, 영구 저장이다
@@ -312,90 +313,90 @@
     // 최종 만들어진 설정 파일다
     Current config as follows:
     {
-    	"agent": {
-    		"metrics_collection_interval": 60,
-    		"run_as_user": "cwagent"
-    	},
-    	"logs": {
-    		"logs_collected": {
-    			"files": {
-    				"collect_list": [
-    					{
-    						"file_path": "home/ubuntu/actions-runner/log/cloudwatch.log",
-    						"log_group_class": "STANDARD",
-    						"log_group_name": "cloudwatch.log",
-    						"log_stream_name": "bang-ggood",
-    						"retention_in_days": 90
-    					}
-    				]
-    			}
-    		}
-    	},
-    	"metrics": {
-    		"aggregation_dimensions": [
-    			[
-    				"InstanceId"
-    			]
-    		],
-    		"append_dimensions": {
-    			"AutoScalingGroupName": "${aws:AutoScalingGroupName}",
-    			"ImageId": "${aws:ImageId}",
-    			"InstanceId": "${aws:InstanceId}",
-    			"InstanceType": "${aws:InstanceType}"
-    		},
-    		"metrics_collected": {
-    			"cpu": {
-    				"measurement": [
-    					"cpu_usage_idle",
-    					"cpu_usage_iowait",
-    					"cpu_usage_user",
-    					"cpu_usage_system"
-    				],
-    				"metrics_collection_interval": 60,
-    				"resources": [
-    					"*"
-    				],
-    				"totalcpu": false
-    			},
-    			"disk": {
-    				"measurement": [
-    					"used_percent",
-    					"inodes_free"
-    				],
-    				"metrics_collection_interval": 60,
-    				"resources": [
-    					"*"
-    				]
-    			},
-    			"diskio": {
-    				"measurement": [
-    					"io_time"
-    				],
-    				"metrics_collection_interval": 60,
-    				"resources": [
-    					"*"
-    				]
-    			},
-    			"mem": {
-    				"measurement": [
-    					"mem_used_percent"
-    				],
-    				"metrics_collection_interval": 60
-    			},
-    			"statsd": {
-    				"metrics_aggregation_interval": 60,
-    				"metrics_collection_interval": 10,
-    				"service_address": ":8125"
-    			},
-    			"swap": {
-    				"measurement": [
-    					"swap_used_percent"
-    				],
-    				"metrics_collection_interval": 60
-    			}
-    		}
-    	}
-    }
+	"agent": {
+		"metrics_collection_interval": 60,
+		"run_as_user": "root"
+	},
+	"logs": {
+		"logs_collected": {
+			"files": {
+				"collect_list": [
+					{
+						"file_path": "/home/ubuntu/actions-runner/server.log",
+						"log_group_class": "STANDARD",
+						"log_group_name": "2024-bang-ggood-prod1",
+						"log_stream_name": "server-log",
+						"retention_in_days": 90
+					}
+				]
+			}
+		}
+	},
+	"metrics": {
+		"aggregation_dimensions": [
+			[
+				"InstanceId"
+			]
+		],
+		"append_dimensions": {
+			"AutoScalingGroupName": "${aws:AutoScalingGroupName}",
+			"ImageId": "${aws:ImageId}",
+			"InstanceId": "${aws:InstanceId}",
+			"InstanceType": "${aws:InstanceType}"
+		},
+		"metrics_collected": {
+			"cpu": {
+				"measurement": [
+					"cpu_usage_idle",
+					"cpu_usage_iowait",
+					"cpu_usage_user",
+					"cpu_usage_system"
+				],
+				"metrics_collection_interval": 60,
+				"resources": [
+					"*"
+				],
+				"totalcpu": false
+			},
+			"disk": {
+				"measurement": [
+					"used_percent",
+					"inodes_free"
+				],
+				"metrics_collection_interval": 60,
+				"resources": [
+					"*"
+				]
+			},
+			"diskio": {
+				"measurement": [
+					"io_time"
+				],
+				"metrics_collection_interval": 60,
+				"resources": [
+					"*"
+				]
+			},
+			"mem": {
+				"measurement": [
+					"mem_used_percent"
+				],
+				"metrics_collection_interval": 60
+			},
+			"statsd": {
+				"metrics_aggregation_interval": 60,
+				"metrics_collection_interval": 10,
+				"service_address": ":8125"
+			},
+			"swap": {
+				"measurement": [
+					"swap_used_percent"
+				],
+				"metrics_collection_interval": 60
+			}
+		}
+	}
+}
     Please check the above content of the config.
     The config file is also located at /opt/aws/amazon-cloudwatch-agent/bin/config.json.
     Edit it manually if needed.
@@ -408,3 +409,5 @@
     ```
     
 4. 완료 후 CloudWatchAgent를 실행한다.
+
+5. 해당 EC2에 IAM 권한을 추가하여 CloudWatch로 기록할 수 있도록 한다.
