@@ -34,10 +34,16 @@
     - 디스트 사용량
     - 로그
 3. CloudWatch agent 설치 과정
-```
+
+```java
+// agent 설치
 wget https://amazoncloudwatch-agent.s3.amazonaws.com/ubuntu/arm64/latest/amazon-cloudwatch-agent.deb
 sudo dpkg -i -E ./amazon-cloudwatch-agent.deb
+
+// config wizard 실행
+sudo /opt/aws/amazon-cloudwatch-agent/bin/amazon-cloudwatch-agent-config-wizard
 ```
+4. CloudWatch agent 설정 과정
     
     ```java
     ================================================================
@@ -412,6 +418,15 @@ sudo dpkg -i -E ./amazon-cloudwatch-agent.deb
     Program exits now.
     ```
     
-4. 완료 후 CloudWatchAgent를 실행한다.
+5. 완료 후 CloudWatchAgent를 실행한다.
+```java
+sudo /opt/aws/amazon-cloudwatch-agent/bin/amazon-cloudwatch-agent-ctl -a fetch-config \
+-m ec2 -c file:/opt/aws/amazon-cloudwatch-agent/bin/config.json -s
+```
 
-5. 해당 EC2에 IAM 권한을 추가하여 CloudWatch로 기록할 수 있도록 한다.
+6. 실행 상태를 확인한다.
+```java
+/opt/aws/amazon-cloudwatch-agent/bin/amazon-cloudwatch-agent-ctl -m ec2 -a status
+```
+
+7. 해당 EC2에 IAM 권한을 추가하여 CloudWatch로 기록할 수 있도록 한다.
